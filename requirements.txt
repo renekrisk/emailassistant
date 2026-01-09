@@ -1,0 +1,12 @@
+python-dotenv
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+requests
+apscheduler
+PyPDF2
+beautifulsoup4
+google-generativeai
+
+
+groq
