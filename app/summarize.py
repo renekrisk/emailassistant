@@ -7,7 +7,11 @@ from typing import List, Dict, Any, Optional
 from PyPDF2 import PdfReader
 
 # Imports for different providers
-import google.generativeai as genai
+import warnings
+with warnings.catch_warnings():
+    warnings.simplefilter("ignore")
+    import google.generativeai as genai
+
 try:
     from groq import Groq
 except ImportError:
